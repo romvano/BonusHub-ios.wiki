@@ -27,14 +27,14 @@
 ***
 - [ ] <b>FAQStoryBoard
 - `Button` 'Back' (-> MenuStoryBoard)
-- `Label` 'FAQ' (unactive)
+- `Label` 'FAQ' (inactive)
 
 
 ### TABBAR
 ***
 - [ ] <b>QRScreenStoryBoard
-- `Image` 'MyQR' (unactive)
-- `Label` 'Myid' (unactive)
+- `Image` 'MyQR' (inactive)
+- `Label` 'Myid' (inactive)
 
 - [ ] <b>MapScreenStoryBoard
 - `...?` 'LocalCompaniesMap'
