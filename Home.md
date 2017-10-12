@@ -1,1 +1,1 @@
-[Task Board](taskboard)
+[Storyboards](storyboards)
